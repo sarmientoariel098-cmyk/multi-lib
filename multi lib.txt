@@ -1,0 +1,12 @@
+{
+  "menu_title": "SYSTEM SELECT",
+  "systems": [
+    {
+      "name": "CYNUS V3",
+      "status": "ONLINE",
+      "lib_name": "libgspace.so",
+      "download_url": "https://shisuixfury.x10.network/Farlight/libgspace.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    }
+  ]
+}
